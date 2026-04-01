@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Barracuda", "Unity.Barracuda.csproj", "{3704B404-D113-0126-771F-6F8B39DA7306}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{62D8E717-15EF-2A47-DBE3-894D8BEF9BF6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Barracuda.Editor", "Unity.Barracuda.Editor.csproj", "{5189DFE5-C694-73DE-699F-9102F28AD2E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Barracuda.ONNX", "Unity.Barracuda.ONNX.csproj", "{D64BBE3E-BFED-4E99-7FD4-E1836D45241A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Barracuda.BurstBLAS", "Unity.Barracuda.BurstBLAS.csproj", "{A7E0BBB7-CBF1-8A5C-23CC-954CC3DF9AA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Barracuda.MacBLAS", "Unity.Barracuda.MacBLAS.csproj", "{1491A5F1-BE69-557A-FDB2-9B8CE554C8B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.Barracuda.iOSBLAS", "Unity.Barracuda.iOSBLAS.csproj", "{8DCE5FE3-1880-06EA-A105-5D1E5B350119}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3704B404-D113-0126-771F-6F8B39DA7306}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3704B404-D113-0126-771F-6F8B39DA7306}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3704B404-D113-0126-771F-6F8B39DA7306}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3704B404-D113-0126-771F-6F8B39DA7306}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62D8E717-15EF-2A47-DBE3-894D8BEF9BF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62D8E717-15EF-2A47-DBE3-894D8BEF9BF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62D8E717-15EF-2A47-DBE3-894D8BEF9BF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62D8E717-15EF-2A47-DBE3-894D8BEF9BF6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5189DFE5-C694-73DE-699F-9102F28AD2E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5189DFE5-C694-73DE-699F-9102F28AD2E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5189DFE5-C694-73DE-699F-9102F28AD2E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5189DFE5-C694-73DE-699F-9102F28AD2E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D64BBE3E-BFED-4E99-7FD4-E1836D45241A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D64BBE3E-BFED-4E99-7FD4-E1836D45241A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D64BBE3E-BFED-4E99-7FD4-E1836D45241A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D64BBE3E-BFED-4E99-7FD4-E1836D45241A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7E0BBB7-CBF1-8A5C-23CC-954CC3DF9AA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7E0BBB7-CBF1-8A5C-23CC-954CC3DF9AA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7E0BBB7-CBF1-8A5C-23CC-954CC3DF9AA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7E0BBB7-CBF1-8A5C-23CC-954CC3DF9AA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1491A5F1-BE69-557A-FDB2-9B8CE554C8B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1491A5F1-BE69-557A-FDB2-9B8CE554C8B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1491A5F1-BE69-557A-FDB2-9B8CE554C8B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1491A5F1-BE69-557A-FDB2-9B8CE554C8B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DCE5FE3-1880-06EA-A105-5D1E5B350119}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DCE5FE3-1880-06EA-A105-5D1E5B350119}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DCE5FE3-1880-06EA-A105-5D1E5B350119}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DCE5FE3-1880-06EA-A105-5D1E5B350119}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
